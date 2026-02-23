@@ -1,0 +1,10 @@
+============================= test session starts =============================
+platform win32 -- Python 3.9.13, pytest-8.4.2, pluggy-1.6.0
+rootdir: C:\Users\rohit\OneDrive\Desktop\CG training\LMS TASKS\SEL2_LOGIN_TEST_PACK
+configfile: pytest.ini
+testpaths: tests
+collected 5 items
+
+tests\test_login_cases.py .....                                          [100%]
+
+======================== 5 passed in 161.92s (0:02:41) ========================
